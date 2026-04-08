@@ -2,8 +2,6 @@
 
 RAG pipeline built in n8n. Upload documents, ask questions in natural language. Text is chunked, embedded via OpenAI, and stored in a vector database. A Groq-powered AI agent with conversational memory performs semantic search and returns context-aware answers.
 
-![Workflow Canvas](workflow-canvas.png)
-
 ## How It Works
 
 The system runs as two connected workflows:
@@ -31,7 +29,7 @@ The system runs as two connected workflows:
 
 ### Installation
 
-1. Import `workflow.json` into your n8n instance (three-dot menu → Import from File)
+1. Import `RAGworkflow.json` into your n8n instance (three-dot menu → Import from File)
 2. Configure credentials:
    - Add your OpenAI API key to the **Embeddings OpenAI** node
    - Add your Groq API key to the **Groq Chat Model** node
