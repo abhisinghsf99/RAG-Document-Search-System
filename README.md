@@ -2,6 +2,9 @@
 
 RAG pipeline built in n8n. Upload documents, ask questions in natural language. Text is chunked, embedded via OpenAI, and stored in a vector database. A Groq-powered AI agent with conversational memory performs semantic search and returns context-aware answers.
 
+<img width="1290" height="610" alt="RAG System" src="https://github.com/user-attachments/assets/85d2d75b-9d1a-4639-968c-4b9cb56d17b4" />
+
+
 ## How It Works
 
 The system runs as two connected workflows:
